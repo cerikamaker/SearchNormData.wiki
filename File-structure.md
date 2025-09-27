@@ -11,16 +11,19 @@ In the best case a library is not depending on others.
 > The name should always be api.rs
 
 That means, that the integration of the library in to a project, must be realized by using the functions of the API.
+This also means that all other rust files are representing objects, that are used by the api.
+To make OOP available we use a special pattern for these files, that is described here:
+[text]()
 
 ```
 sn_directives/
 ├── Cargo.toml
 └── src/
     ├── traits/
+    ├── directives.rs
+    ├── others.rs
     ├── lib.rs
-    ├── directive.rs
-    ├── api.rs
-    └── more_module.rs
+    └── api.rs
 ```
 
 ### lib.rs
@@ -29,5 +32,5 @@ Because we said, that a project should only be allowed to use the function from 
 
 ```rust
 pub mod api;
-mod directive;
+mod directives;
 ```
