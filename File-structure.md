@@ -13,7 +13,7 @@ In the best case a library is not depending on others.
 That means, that the integration of the library in to a project, must be realized by using the functions of the API.
 This also means that all other rust files are representing objects, that are used by the api.
 To make OOP available we use a special pattern for these files, that is described here:
-[text]()
+[OOP-Pattern](https://github.com/cerikamaker/SearchNormData/wiki/OOP-Pattern)
 
 ```
 sn_directives/
