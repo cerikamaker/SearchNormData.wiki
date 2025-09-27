@@ -12,8 +12,6 @@ In the best case a library is not depending on others.
 
 That means, that the integration of the library in to a project, must be realized by using the functions of the API.
 
-The figure below shows just an example.
-
 ```
 sn_directives/
 ├── Cargo.toml
@@ -23,4 +21,13 @@ sn_directives/
     ├── directive.rs
     ├── api.rs
     └── more_module.rs
+```
+
+### lib.rs
+
+Because we said, that a project should only be allowed to use the function from the api.rs only that one should be defined as public.
+
+```rust
+pub mod api;
+mod directive;
 ```
