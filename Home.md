@@ -1,1 +1,1 @@
-Welcome to the SearchNormData wiki!
+Welcome to the SearchNormData Wiki!
