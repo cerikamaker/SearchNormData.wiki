@@ -12,3 +12,8 @@ But if we wan to use theses structs inside a collection, we can not, because we 
 In a collection we can use only one type.
 The solution could be to use Enums where we handle all the struct that are related to each other.
 Now it is possible to use that Enum inside a collection where all structs are available.
+
+> ToDo:
+> - Thinking about which methods make sense to be used inside the enum and which on inside the struct.
+> - Use of traits as use case for these enums as well as for the structs
+
