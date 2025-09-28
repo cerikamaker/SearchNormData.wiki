@@ -10,3 +10,5 @@ With it code can be make reachable from JavaScript to Rust and vice versa.
 
 ## web-sys
 Web-sys is based on wasm-bindgen and provides the interface to the JAvaScript DOM, window-system and so on.
+
+# Concept
