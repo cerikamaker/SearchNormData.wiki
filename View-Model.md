@@ -27,4 +27,4 @@ The model and the view do not know each other and do not know the viewmodel as w
 For the communication and also for data storing it is essential, that every object from the datamodel has an ID.
 The view than always hat to refer to this ID, if a change needs to be done.
 All the dataobject shall be collected in a hashmap or similar.
-To get a common datatype a enum should be used.
+To get a common datatype a ***enum*** should be used.
