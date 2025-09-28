@@ -1,0 +1,1 @@
+Rust as a webassembly can be used as a view model for webpages.
