@@ -23,3 +23,6 @@ The model and the view model are realized in Rust.
 The difference to a typical MVVM-Patter here is, that the center is the viewmodel.
 The viewmodel knows the model and the view as well.
 The model and the view do not know each other and do not know the viewmodel as well.
+
+For the communication and also for data storing it is essential, that every object from the datamodel has an ID.
+The view than always hat to refer to this ID, if a change needs to be done. 
